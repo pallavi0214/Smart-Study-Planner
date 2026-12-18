@@ -8,7 +8,7 @@ async function loadStatistics() {
     }
 
     try {
-        const response = await fetch("http://localhost:5000/api/tasks/stats", {
+        const response = await fetch("https://smart-study-planner-api-yf5i.onrender.com/api/tasks/stats", {
             method: "GET",
             headers: {
                 "Authorization": `Bearer ${token}`

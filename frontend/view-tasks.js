@@ -1,3 +1,4 @@
+
 async function loadTasks() {
     const token = localStorage.getItem("token");
     const taskList = document.getElementById("taskList");
@@ -8,7 +9,7 @@ async function loadTasks() {
     }
 
     try {
-        const response = await fetch("http://localhost:5000/api/tasks/all", {
+        const response = await fetch("https://smart-study-planner-api-yf5i.onrender.com/api/tasks/all", {
             method: "GET",
             headers: {
                 "Authorization": `Bearer ${token}`
@@ -34,14 +35,14 @@ async function loadTasks() {
                     <p>Date: ${new Date(task.date).toLocaleDateString()}</p>
                     <p>Status: ${task.completed ? "Completed" : "Pending"}</p>
                     <button onclick="markCompleted('${task._id}')">
-    Mark as Completed
-</button>
-<button onclick="deleteTask('${task._id}')">
-    Delete Task
-</button>
-<button onclick="editTask('${task._id}')">
-    Edit Task
-</button>
+                        Mark as Completed
+                    </button>
+                    <button onclick="deleteTask('${task._id}')">
+                        Delete Task
+                    </button>
+                    <button onclick="editTask('${task._id}')">
+                        Edit Task
+                    </button>
                     <hr>
                 `;
 
@@ -56,12 +57,13 @@ async function loadTasks() {
         taskList.innerText = "Unable to load study tasks";
     }
 }
+
 async function markCompleted(taskId) {
     const token = localStorage.getItem("token");
 
     try {
         const response = await fetch(
-            `http://localhost:5000/api/tasks/complete/${taskId}`,
+            `https://smart-study-planner-api-yf5i.onrender.com/api/tasks/complete/${taskId}`,
             {
                 method: "PUT",
                 headers: {
@@ -83,6 +85,7 @@ async function markCompleted(taskId) {
         alert("Unable to update task");
     }
 }
+
 async function deleteTask(taskId) {
     const token = localStorage.getItem("token");
 
@@ -94,7 +97,7 @@ async function deleteTask(taskId) {
 
     try {
         const response = await fetch(
-            `http://localhost:5000/api/tasks/delete/${taskId}`,
+            `https://smart-study-planner-api-yf5i.onrender.com/api/tasks/delete/${taskId}`,
             {
                 method: "DELETE",
                 headers: {
@@ -116,6 +119,7 @@ async function deleteTask(taskId) {
         alert("Unable to delete task");
     }
 }
+
 async function editTask(taskId) {
     const token = localStorage.getItem("token");
 
@@ -130,7 +134,7 @@ async function editTask(taskId) {
 
     try {
         const response = await fetch(
-            `http://localhost:5000/api/tasks/update/${taskId}`,
+            `https://smart-study-planner-api-yf5i.onrender.com/api/tasks/update/${taskId}`,
             {
                 method: "PUT",
                 headers: {
@@ -158,4 +162,5 @@ async function editTask(taskId) {
         alert("Unable to update task");
     }
 }
+
 loadTasks();

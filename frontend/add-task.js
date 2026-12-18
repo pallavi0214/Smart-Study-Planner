@@ -1,3 +1,4 @@
+
 async function addTask() {
     const subject = document.getElementById("subject").value;
     const topic = document.getElementById("topic").value;
@@ -13,7 +14,7 @@ async function addTask() {
     }
 
     try {
-        const response = await fetch("http://localhost:5000/api/tasks/add", {
+        const response = await fetch("https://smart-study-planner-api-yf5i.onrender.com/api/tasks/add", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json",
