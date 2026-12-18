@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Study Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>📚 Smart Study Planner</h1>
+        <p>Plan your studies. Achieve your goals.</p>
+
+        <div class="form-box">
+
+            <button onclick="showLogin()">Login</button>
+            <br><br>
+            <button onclick="showRegister()">Register</button>
+
+            <div id="loginForm">
+                <h2>Welcome Back!</h2>
+
+                <input type="email" id="loginEmail" placeholder="Enter email">
+                <input type="password" id="loginPassword" placeholder="Enter password">
+
+                <button onclick="login()">Login</button>
+            </div>
+
+            <div id="registerForm" style="display:none;">
+                <h2>Create Account</h2>
+
+                <input type="text" id="registerName" placeholder="Enter name">
+                <input type="email" id="registerEmail" placeholder="Enter email">
+                <input type="password" id="registerPassword" placeholder="Enter password">
+
+                <button onclick="register()">Create Account</button>
+            </div>
+
+            <p id="message"></p>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View Study Tasks</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>My Study Tasks</h1>
+        <p>View all your study plans here.</p>
+
+        <div class="form-box">
+            <h2>All Tasks</h2>
+
+            <div id="taskList">
+                Loading tasks...
+            </div>
+
+            <p id="message"></p>
+        </div>
+
+        <br>
+
+        <button onclick="window.location.href='add-task.html'">
+            Add New Task
+        </button>
+
+        <br><br>
+
+        <button onclick="window.location.href='dashboard.html'">
+            Back to Dashboard
+        </button>
+    </div>
+
+    <script src="view-tasks.js"></script>
+</body>
+</html>

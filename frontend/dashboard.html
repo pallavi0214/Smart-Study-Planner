@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Study Planner Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>📚 Smart Study Planner</h1>
+        <p>Welcome to your personal study dashboard!</p>
+
+        <div class="form-box">
+            <h2>📊 Study Statistics</h2>
+
+            <p>Total Tasks: <span id="totalTasks">0</span></p>
+
+            <p>Completed Tasks: <span id="completedTasks">0</span></p>
+
+            <p>Pending Tasks: <span id="pendingTasks">0</span></p>
+        </div>
+
+        <div class="form-box">
+            <h2>Manage Your Studies</h2>
+
+            <button onclick="window.location.href='add-task.html'">
+                ➕ Add Study Task
+            </button>
+
+            <br><br>
+
+            <button onclick="window.location.href='view-tasks.html'">
+                📖 View Study Tasks
+            </button>
+
+            <br><br>
+
+            <button onclick="logout()">
+                🚪 Logout
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="dashboard.js"></script>
+
+</body>
+</html>

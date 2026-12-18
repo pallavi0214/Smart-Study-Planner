@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Study Task</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Add Study Task</h1>
+        <p>Organize your learning schedule.</p>
+
+        <div class="form-box">
+            <h2>New Task</h2>
+
+            <input type="text" id="subject" placeholder="Enter subject">
+
+            <input type="text" id="topic" placeholder="Enter topic">
+
+            <input type="date" id="date">
+
+            <button onclick="addTask()">Add Task</button>
+
+            <p id="message"></p>
+
+            <button onclick="goToDashboard()">Back to Dashboard</button>
+        </div>
+    </div>
+
+    <script src="add-task.js"></script>
+</body>
+</html>
